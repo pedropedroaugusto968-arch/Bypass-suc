@@ -1,0 +1,2 @@
+#include "resource.h"
+IDI_ICON1 ICON "icon.ico" // Você precisa de um arquivo icon.ico na pasta
